@@ -1,0 +1,10 @@
+Feature,RF_Impurity_Importance,Best_Model_Permutation_F1
+ph,0.1298,0.0664
+Sulfate,0.1262,0.0985
+Hardness,0.1218,0.0251
+Chloramines,0.1167,0.0336
+Solids,0.1115,0.036
+Conductivity,0.1021,-0.0036
+Turbidity,0.099,-0.0041
+Trihalomethanes,0.0965,0.0082
+Organic_carbon,0.0964,0.0152
